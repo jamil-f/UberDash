@@ -180,6 +180,16 @@ function App() {
 
       {trips.length > 0 && (
         <div>
+          <div className="sticky-year">
+            <span>Viewing:</span>
+
+            <strong>
+              {selectedYear === "all"
+                ? "All Years"
+                : selectedYear}
+            </strong>
+          </div>
+
          <h2>{selectedYear === "all"
             ? "Your Lifetime Uber Stats"
             : `Your ${selectedYear} Uber Stats`}</h2>
